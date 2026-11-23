@@ -13,7 +13,7 @@ OP,L2,optimism,op-mainnet,DefiLlama does not report holders revenue,365,coinbase
 PENDLE,DeFi,pendle,pendle,,365,coinbase+kraken,True,True,True
 JUP,DeFi,jupiter-exchange-solana,jupiter,no coinbase USD pair,365,kraken,True,True,True
 CRV,DeFi,curve-dao-token,curve-finance,,365,coinbase+kraken,True,True,True
-ENA,DeFi,ethena,ethena,DefiLlama does not report holders revenue,365,coinbase+kraken,True,True,True
+ENA,DeFi,ethena,ethena,,365,coinbase+kraken,True,True,True
 COMP,DeFi,compound-governance-token,compound-finance,,365,coinbase+kraken,True,True,True
 AERO,DeFi,aerodrome-finance,aerodrome,,365,coinbase+kraken,True,True,True
 ONDO,DeFi,ondo-finance,ondo-finance,,365,coinbase+kraken,True,True,True

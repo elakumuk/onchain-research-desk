@@ -1,9 +1,9 @@
 {
  "ok": true,
  "facts": "reports/facts.json",
- "facts_sha256": "7987835c62b088fd798b9bb553e4d9ed06ddbc82d6e04a1b49e201e3bd439471",
+ "facts_sha256": "17284cd04ccbf73ea572657f6f59ab8736bcab31ab85797893a83425d97e9977",
  "registry_mode": "snapshot",
- "data_as_of": "2026-11-16T15:47:55Z",
+ "data_as_of": "2026-11-23T18:07:54Z",
  "wall_clock_checked_at": null,
  "limits": {
   "max_lag_hours": 48.0,
@@ -14,8 +14,8 @@
   {
    "path": "reports/memos/AAVE.md",
    "ok": true,
-   "n_claims": 78,
-   "n_verified": 78,
+   "n_claims": 75,
+   "n_verified": 75,
    "cited_ids": [
     "fund.AAVE.fees_365d_usd",
     "fund.AAVE.fees_runrate_usd",
@@ -40,7 +40,6 @@
     "liq.AAVE.depth_1pct_usd",
     "liq.AAVE.depth_2pct_usd",
     "liq.AAVE.slip_100k_bps",
-    "liq.AAVE.slip_1m_bps",
     "liq.AAVE.spread_bps",
     "lr.tok.AAVE.amihud_first_year_bps_per_1m",
     "lr.tok.AAVE.amihud_last_year_bps_per_1m",
@@ -350,8 +349,8 @@
   {
    "path": "reports/memos/CRV.md",
    "ok": true,
-   "n_claims": 75,
-   "n_verified": 75,
+   "n_claims": 78,
+   "n_verified": 78,
    "cited_ids": [
     "fund.CRV.fees_365d_usd",
     "fund.CRV.fees_runrate_usd",
@@ -376,6 +375,7 @@
     "liq.CRV.depth_1pct_usd",
     "liq.CRV.depth_2pct_usd",
     "liq.CRV.slip_100k_bps",
+    "liq.CRV.slip_1m_bps",
     "liq.CRV.spread_bps",
     "lr.tok.CRV.amihud_first_year_bps_per_1m",
     "lr.tok.CRV.amihud_last_year_bps_per_1m",
@@ -423,8 +423,8 @@
   {
    "path": "reports/memos/ENA.md",
    "ok": true,
-   "n_claims": 54,
-   "n_verified": 54,
+   "n_claims": 53,
+   "n_verified": 53,
    "cited_ids": [
     "fund.ENA.fees_365d_usd",
     "fund.ENA.fees_runrate_usd",
@@ -442,7 +442,6 @@
     "liq.ENA.depth_1pct_usd",
     "liq.ENA.depth_2pct_usd",
     "liq.ENA.slip_100k_bps",
-    "liq.ENA.slip_1m_bps",
     "liq.ENA.spread_bps",
     "mkt.ENA.circulating_supply_count",
     "mkt.ENA.fdv_usd",
@@ -456,8 +455,10 @@
     "param.depth_band_2_pct",
     "param.est_window_days",
     "param.fees_trailing_window_days",
+    "param.holder_accrual_flag_pct",
     "param.liquidation_position_usd",
     "param.max_adv_fraction_pct",
+    "param.min_fee_for_flag_usd",
     "param.order_size_100k_usd",
     "param.order_size_10m_usd",
     "param.order_size_1m_usd",
@@ -941,8 +942,8 @@
   {
    "path": "reports/memos/ONDO.md",
    "ok": true,
-   "n_claims": 59,
-   "n_verified": 59,
+   "n_claims": 62,
+   "n_verified": 62,
    "cited_ids": [
     "fund.ONDO.fees_365d_usd",
     "fund.ONDO.fees_coverage_days",
@@ -963,6 +964,7 @@
     "liq.ONDO.depth_1pct_usd",
     "liq.ONDO.depth_2pct_usd",
     "liq.ONDO.slip_100k_bps",
+    "liq.ONDO.slip_1m_bps",
     "liq.ONDO.spread_bps",
     "mkt.ONDO.circulating_supply_count",
     "mkt.ONDO.fdv_usd",
@@ -1066,8 +1068,8 @@
   {
    "path": "reports/memos/PENDLE.md",
    "ok": true,
-   "n_claims": 61,
-   "n_verified": 61,
+   "n_claims": 60,
+   "n_verified": 60,
    "cited_ids": [
     "fund.PENDLE.fees_365d_usd",
     "fund.PENDLE.fees_runrate_usd",
@@ -1091,7 +1093,6 @@
     "liq.PENDLE.days_to_liq_10m_at_10pct_days",
     "liq.PENDLE.depth_1pct_usd",
     "liq.PENDLE.depth_2pct_usd",
-    "liq.PENDLE.slip_100k_bps",
     "liq.PENDLE.spread_bps",
     "mkt.PENDLE.circulating_supply_count",
     "mkt.PENDLE.fdv_usd",
@@ -1260,8 +1261,8 @@
   {
    "path": "reports/memos/UNI.md",
    "ok": true,
-   "n_claims": 78,
-   "n_verified": 78,
+   "n_claims": 75,
+   "n_verified": 75,
    "cited_ids": [
     "fund.UNI.fees_365d_usd",
     "fund.UNI.fees_runrate_usd",
@@ -1286,7 +1287,6 @@
     "liq.UNI.depth_1pct_usd",
     "liq.UNI.depth_2pct_usd",
     "liq.UNI.slip_100k_bps",
-    "liq.UNI.slip_1m_bps",
     "liq.UNI.spread_bps",
     "lr.tok.UNI.amihud_first_year_bps_per_1m",
     "lr.tok.UNI.amihud_last_year_bps_per_1m",
