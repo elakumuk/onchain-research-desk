@@ -1,1 +1,1 @@
-{"fetched_at": "2026-11-30T19:09:58.940708+00:00", "url": "https://api.llama.fi/summary/fees/op-mainnet", "params": {"dataType": "dailyHoldersRevenue"}, "payload": null, "http_status": 400}
+{"fetched_at": "2026-12-15T01:37:40.592910+00:00", "url": "https://api.llama.fi/summary/fees/op-mainnet", "params": {"dataType": "dailyHoldersRevenue"}, "payload": null, "http_status": 400}

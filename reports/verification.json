@@ -1,9 +1,9 @@
 {
  "ok": true,
  "facts": "reports/facts.json",
- "facts_sha256": "020279c95413f7bcd965b939f5f974584198c444ac60385a18edd391e414b26e",
+ "facts_sha256": "92d806b65613db85b85b04b8a49fa4d877836b4b4c6b60f4bea67b339fa19ecc",
  "registry_mode": "snapshot",
- "data_as_of": "2026-11-30T19:11:35Z",
+ "data_as_of": "2026-12-15T01:41:19Z",
  "wall_clock_checked_at": null,
  "limits": {
   "max_lag_hours": 48.0,
@@ -213,10 +213,11 @@
   {
    "path": "reports/memos/BTC.md",
    "ok": true,
-   "n_claims": 64,
-   "n_verified": 64,
+   "n_claims": 65,
+   "n_verified": 65,
    "cited_ids": [
     "fund.BTC.fees_365d_usd",
+    "fund.BTC.fees_coverage_days",
     "fund.BTC.fees_runrate_usd",
     "fund.BTC.fees_runrate_vs_365d_x",
     "fund.BTC.float_ratio_pct",
@@ -277,8 +278,8 @@
   {
    "path": "reports/memos/COMP.md",
    "ok": true,
-   "n_claims": 73,
-   "n_verified": 73,
+   "n_claims": 72,
+   "n_verified": 72,
    "cited_ids": [
     "fund.COMP.fees_365d_usd",
     "fund.COMP.fees_runrate_usd",
@@ -299,7 +300,6 @@
     "liq.COMP.days_to_liq_10m_at_10pct_days",
     "liq.COMP.depth_1pct_usd",
     "liq.COMP.depth_2pct_usd",
-    "liq.COMP.slip_100k_bps",
     "liq.COMP.spread_bps",
     "lr.tok.COMP.amihud_first_year_bps_per_1m",
     "lr.tok.COMP.amihud_last_year_bps_per_1m",
@@ -617,8 +617,8 @@
   {
    "path": "reports/memos/JTO.md",
    "ok": true,
-   "n_claims": 63,
-   "n_verified": 63,
+   "n_claims": 76,
+   "n_verified": 76,
    "cited_ids": [
     "fund.JTO.fees_365d_usd",
     "fund.JTO.fees_runrate_usd",
@@ -644,6 +644,16 @@
     "liq.JTO.depth_2pct_usd",
     "liq.JTO.slip_100k_bps",
     "liq.JTO.spread_bps",
+    "lr.tok.JTO.amihud_first_year_bps_per_1m",
+    "lr.tok.JTO.amihud_last_year_bps_per_1m",
+    "lr.tok.JTO.drawdown_now_pct",
+    "lr.tok.JTO.history_days",
+    "lr.tok.JTO.max_drawdown_pct",
+    "lr.tok.JTO.median_volume_first_year_usd",
+    "lr.tok.JTO.median_volume_last_year_usd",
+    "lr.tok.JTO.months_in_universe_count",
+    "lr.tok.JTO.months_listed_count",
+    "lr.tok.JTO.vol_ann_pct",
     "mkt.JTO.circulating_supply_count",
     "mkt.JTO.fdv_usd",
     "mkt.JTO.mcap_usd",
@@ -657,6 +667,8 @@
     "param.fees_trailing_window_days",
     "param.holder_accrual_flag_pct",
     "param.liquidation_position_usd",
+    "param.lr_min_history_days",
+    "param.lr_top_k_count",
     "param.max_adv_fraction_pct",
     "param.min_fee_for_flag_usd",
     "param.order_size_100k_usd",
@@ -945,8 +957,8 @@
   {
    "path": "reports/memos/ONDO.md",
    "ok": true,
-   "n_claims": 58,
-   "n_verified": 58,
+   "n_claims": 60,
+   "n_verified": 60,
    "cited_ids": [
     "fund.ONDO.fees_365d_usd",
     "fund.ONDO.fees_runrate_usd",
@@ -958,6 +970,8 @@
     "fund.ONDO.holders_revenue_runrate_usd",
     "fund.ONDO.p_fees_fdv_x",
     "fund.ONDO.p_fees_mcap_x",
+    "fund.ONDO.p_revenue_fdv_x",
+    "fund.ONDO.p_revenue_mcap_x",
     "fund.ONDO.revenue_365d_usd",
     "fund.ONDO.take_rate_365d_pct",
     "liq.ONDO.adv_30d_usd",
@@ -1003,10 +1017,11 @@
   {
    "path": "reports/memos/OP.md",
    "ok": true,
-   "n_claims": 64,
-   "n_verified": 64,
+   "n_claims": 65,
+   "n_verified": 65,
    "cited_ids": [
     "fund.OP.fees_365d_usd",
+    "fund.OP.fees_coverage_days",
     "fund.OP.fees_runrate_usd",
     "fund.OP.fees_runrate_vs_365d_x",
     "fund.OP.float_ratio_pct",
@@ -1190,10 +1205,11 @@
   {
    "path": "reports/memos/SOL.md",
    "ok": true,
-   "n_claims": 77,
-   "n_verified": 77,
+   "n_claims": 78,
+   "n_verified": 78,
    "cited_ids": [
     "fund.SOL.fees_365d_usd",
+    "fund.SOL.fees_coverage_days",
     "fund.SOL.fees_runrate_usd",
     "fund.SOL.fees_runrate_vs_365d_x",
     "fund.SOL.float_ratio_pct",
@@ -1263,8 +1279,8 @@
   {
    "path": "reports/memos/UNI.md",
    "ok": true,
-   "n_claims": 78,
-   "n_verified": 78,
+   "n_claims": 75,
+   "n_verified": 75,
    "cited_ids": [
     "fund.UNI.fees_365d_usd",
     "fund.UNI.fees_runrate_usd",
@@ -1289,7 +1305,6 @@
     "liq.UNI.depth_1pct_usd",
     "liq.UNI.depth_2pct_usd",
     "liq.UNI.slip_100k_bps",
-    "liq.UNI.slip_1m_bps",
     "liq.UNI.spread_bps",
     "lr.tok.UNI.amihud_first_year_bps_per_1m",
     "lr.tok.UNI.amihud_last_year_bps_per_1m",
